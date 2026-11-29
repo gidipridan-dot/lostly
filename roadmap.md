@@ -45,3 +45,8 @@
 - [x] Make the crew's search visible after a lost report: named phases, a filling bar, and a slow reveal before the spark.
 - [x] Keep the waiting screen inside one phone screen and preserve a skip escape hatch.
 - [x] Check the reveal timing on a phone.
+
+# Product showcase
+- [x] Add a separate public showcase with actual product screenshots and honest feature status.
+- [x] Add fullscreen, touch navigation, section links, and high-resolution PNG export.
+- [x] Verify desktop, phone, exports, and existing demo entrances.

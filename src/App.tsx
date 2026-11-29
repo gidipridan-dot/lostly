@@ -7,6 +7,7 @@ import Index from "./pages/Index";
 import DemoStart from "./pages/DemoStart";
 import NotFound from "./pages/NotFound";
 import FestivalDemo from "./pages/FestivalDemo";
+import Showcase from "./pages/Showcase";
 
 const queryClient = new QueryClient();
 
@@ -18,6 +19,7 @@ const App = () => (
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Index />} />
+          <Route path="/showcase" element={<Showcase />} />
           <Route path="/demo" element={<DemoStart />} />
           <Route path="/festival" element={<FestivalDemo key="festival-home" />} />
           <Route path="/festival/lost" element={<FestivalDemo key="festival-lost" />} />
