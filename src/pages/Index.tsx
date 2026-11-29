@@ -1,13 +1,14 @@
 import { ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { contactDestination } from "@/lib/site";
+import { ReturnLogo } from "@/components/return-logo";
 
 const Index = () => {
   return (
     <div className="brand-home min-h-screen bg-background text-foreground">
       <a href="#main" className="brand-skip">Skip to content</a>
       <header className="brand-header brand-container">
-        <a href="/" aria-label="Lostly home" className="brand-wordmark">Lostly</a>
+        <a href="/" aria-label="Lostly home" className="brand-wordmark"><ReturnLogo className="brand-symbol" /><span>Lostly</span></a>
         <Button asChild variant="link" className="brand-contact">
           <a href={contactDestination}>Get in touch <ArrowUpRight aria-hidden="true" /></a>
         </Button>
@@ -28,7 +29,7 @@ const Index = () => {
         </section>
       </main>
       <footer className="brand-footer brand-container">
-        <div><p className="brand-footer-wordmark">Lostly.</p><p className="brand-tagline">Made for a world in motion.</p></div>
+        <div><p className="brand-footer-wordmark"><ReturnLogo className="brand-symbol" /><span>Lostly.</span></p><p className="brand-tagline">Made for a world in motion.</p></div>
         <div className="brand-footer-meta">
           <p>© {new Date().getFullYear()} Lostly.</p>
           <Button asChild variant="link" className="brand-contact"><a href={contactDestination}>Contact <ArrowUpRight aria-hidden="true" /></a></Button>
