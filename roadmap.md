@@ -50,3 +50,7 @@
 - [x] Add a separate public showcase with actual product screenshots and honest feature status.
 - [x] Add fullscreen, touch navigation, section links, and high-resolution PNG export.
 - [x] Verify desktop, phone, exports, and existing demo entrances.
+
+# Showcase downloads
+- [x] Provide clean 1920×1080 PNG downloads for every section and one complete ZIP.
+- [x] Verify downloaded dimensions, ZIP contents, and desktop/mobile buttons.

@@ -8,3 +8,4 @@
 - When the chosen category is the catch-all "Other", the item-name field is the first thing to fill and the typed name replaces "Other" in every flow string; keep that rule in src/lib/item-naming.ts so all flows (classic and venue demos) behave the same.
 - Scope editorial homepage palette and layout overrides to `.editorial-home`; shared controls use semantic tokens so festival journey state and route behavior remain independent of presentation.
 - Keep /showcase as a separate read-only case study with one 1920×1080 scaler and URL-driven sections; use captured application screens and label proposed operations separately so the demo remains unchanged.
+- Prebuild showcase PNGs and their ZIP from the slide-only render and serve immutable same-origin asset links; regenerate exports when showcase visuals change to avoid browser-dependent export failures.
