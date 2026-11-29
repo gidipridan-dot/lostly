@@ -1,46 +1,39 @@
-import { Navigation } from "@/components/navigation";
-import { HeroSection } from "@/components/hero-section";
-import { ProblemSolution } from "@/components/problem-solution";
-import { DetailedExplanation } from "@/components/detailed-explanation";
-import { AdvancedFeatures } from "@/components/advanced-features";
-import { HowItWorks } from "@/components/how-it-works";
-import { EnterpriseFeatures } from "@/components/enterprise-features";
-import { ROICalculator } from "@/components/roi-calculator";
-import { Pricing } from "@/components/pricing";
-import { FAQ } from "@/components/faq";
-import { LeadQualificationForm } from "@/components/lead-qualification-form";
-import { Footer } from "@/components/footer";
-import { useEffect, useRef } from "react";
+import { ArrowUpRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { contactDestination } from "@/lib/site";
 
 const Index = () => {
-  const root = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const sections = root.current?.querySelectorAll(':scope > section:not(.editorial-opening)');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add('section-arrived');
-        observer.unobserve(entry.target);
-      });
-    }, { threshold: 0.02 });
-    sections?.forEach((section) => { section.classList.add('editorial-section'); observer.observe(section); });
-    return () => observer.disconnect();
-  }, []);
   return (
-    <div ref={root} className="editorial-home min-h-screen bg-background text-foreground">
-      <Navigation />
-      <HeroSection />
-      <ProblemSolution />
-      <DetailedExplanation />
-      <HowItWorks />
-      <EnterpriseFeatures />
-      <ROICalculator />
-      <AdvancedFeatures />
-      <Pricing />
-      <FAQ />
-      <LeadQualificationForm />
-      <Footer />
+    <div className="brand-home min-h-screen bg-background text-foreground">
+      <a href="#main" className="brand-skip">Skip to content</a>
+      <header className="brand-header brand-container">
+        <a href="/" aria-label="Lostly home" className="brand-wordmark">Lostly</a>
+        <Button asChild variant="link" className="brand-contact">
+          <a href={contactDestination}>Get in touch <ArrowUpRight aria-hidden="true" /></a>
+        </Button>
+      </header>
+      <main id="main" tabIndex={-1}>
+        <section className="brand-hero brand-container" aria-labelledby="brand-headline">
+          <h1 id="brand-headline" className="brand-headline brand-arrive">
+            <span>Lost doesn't</span><span>mean gone.</span>
+          </h1>
+          <p className="brand-support brand-arrive">A better way to reconnect people<br className="brand-desktop-break" /> with the things they lose.</p>
+          <Button asChild variant="link" className="brand-contact brand-hero-contact brand-arrive">
+            <a href={contactDestination}>Get in touch <ArrowUpRight aria-hidden="true" /></a>
+          </Button>
+        </section>
+        <section className="brand-statement brand-container" aria-labelledby="brand-belief">
+          <h2 id="brand-belief">We believe losing something shouldn't mean losing it forever.</h2>
+          <p>Lostly is building a simpler, smarter and more human way to bring lost things back to where they belong.</p>
+        </section>
+      </main>
+      <footer className="brand-footer brand-container">
+        <div><p className="brand-footer-wordmark">Lostly.</p><p className="brand-tagline">Made for a world in motion.</p></div>
+        <div className="brand-footer-meta">
+          <p>© {new Date().getFullYear()} Lostly.</p>
+          <Button asChild variant="link" className="brand-contact"><a href={contactDestination}>Contact <ArrowUpRight aria-hidden="true" /></a></Button>
+        </div>
+      </footer>
     </div>
   );
 };

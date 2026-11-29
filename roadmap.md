@@ -54,3 +54,8 @@
 # Showcase downloads
 - [x] Provide clean 1920×1080 PNG downloads for every section and one complete ZIP.
 - [x] Verify downloaded dimensions, ZIP contents, and desktop/mobile buttons.
+
+# Brand-first homepage
+- [x] Replace the homepage with a minimal header, purpose statement, contact links and footer.
+- [x] Add editable contact destination, brand favicon and search/social metadata.
+- [x] Verify phone/desktop layouts, contact links, reduced motion and preserved demo pages.
