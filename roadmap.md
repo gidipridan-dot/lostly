@@ -59,3 +59,8 @@
 - [x] Replace the homepage with a minimal header, purpose statement, contact links and footer.
 - [x] Add editable contact destination, brand favicon and search/social metadata.
 - [x] Verify phone/desktop layouts, contact links, reduced motion and preserved demo pages.
+
+# Uploaded brand assets
+- [x] Replace the temporary homepage artwork with the uploaded Lostly lockup and app icon.
+- [x] Carry the uploaded logo into the festival entrance without changing the journey.
+- [x] Verify homepage, festival entrance, and browser icon on phone and desktop.

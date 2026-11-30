@@ -13,6 +13,7 @@ import { FestivalQuestTrail } from '@/components/festival-quest-trail';
 import { FestivalFinderJourney } from '@/components/festival-finder-journey';
 import { FestivalLightPath } from '@/components/festival-light-path';
 import { JourneyLoader, preloadJourneyImage } from '@/components/journey-loader';
+import { LostlyLockup } from '@/components/lostly-lockup';
 import campImage from '@/assets/desert-camp.asset.json';
 
 const categories = [
@@ -64,8 +65,8 @@ export default function FestivalDemo() {
             <span className="leading-tight"><span className="block text-xl font-semibold">MIDBURN</span><span className="festival-meta text-xs text-muted-foreground">Lost & Found</span></span>
           </Link>
           <div className="flex items-center gap-3">
-            <span className="festival-meta rounded-full border border-border px-3 py-1 text-xs text-muted-foreground">Festival concept</span>
-            <Button asChild variant="ghost" size="sm" className="hidden sm:inline-flex"><Link to="/">Lostly home <ArrowRight /></Link></Button>
+            <span className="festival-meta hidden rounded-full border border-border px-3 py-1 text-xs text-muted-foreground sm:inline-flex">Festival concept</span>
+            <Button asChild variant="ghost" size="sm" className="festival-home-link px-2 hover:scale-100"><Link to="/" aria-label="Lostly home"><LostlyLockup className="festival-lockup" /><ArrowRight className="hidden sm:block" /></Link></Button>
           </div>
         </div>
       </header>
