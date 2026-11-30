@@ -6,7 +6,6 @@ import { Button } from '@/components/ui/button';
 import { ScaledShowcase, ShowcaseSlide } from '@/components/showcase-slide';
 import { showcaseIndex, showcaseSections } from '@/lib/showcase';
 import { showcasePng, showcaseZip } from '@/lib/showcase-downloads';
-import { SurfaceSwitch } from '@/components/surface-switch';
 
 export default function Showcase() {
   const [params, setParams] = useSearchParams();
@@ -70,7 +69,6 @@ export default function Showcase() {
     <header className="showcase-toolbar">
       <div className="flex min-w-0 items-center gap-3 sm:gap-6">
         <Link to="/" className="showcase-brand">Lostly <span>Product showcase</span></Link>
-        <SurfaceSwitch />
       </div>
       <div className="flex items-center gap-1">
         <Button variant="ghost" size="icon" title="Section overview" aria-label="Section overview" aria-pressed={overview} onClick={() => setOverview(!overview)}><Grid2X2 /></Button>
@@ -80,7 +78,6 @@ export default function Showcase() {
         <Button variant="outline" onClick={present}><Maximize /> <span className="hidden sm:inline">Present</span></Button>
       </div>
     </header>
-    <div className="surface-bar"><SurfaceSwitch /></div>
     <div className="showcase-workspace">
       <aside className="showcase-sidebar" aria-label="Product sections">
         <p className="festival-meta text-xs text-muted-foreground px-4 pb-4">The product, in the field</p>
