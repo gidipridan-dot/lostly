@@ -68,3 +68,8 @@
 # Surface switch
 - [x] Put one clear switch between the one-pager and the live demo on both surfaces.
 - [x] Check the switch on phone and desktop, including deep festival routes.
+
+# Two public links
+- [x] Make the product showcase the homepage and keep the festival demo separate.
+- [x] Preserve old showcase section links and update the shared switch.
+- [x] Verify homepage, legacy links and round-trip navigation on desktop and phone.

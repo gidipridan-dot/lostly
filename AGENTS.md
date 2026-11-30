@@ -6,8 +6,8 @@
 - Share the festival quest trail across reporting and reunion, and opt into festival quiz presentation with a prop so classic verification stays unchanged.
 - Show festival progression through the shared light-path visual driven by the reunion stage index, replacing duplicate progress displays so the light grows consistently from report to reunion.
 - When the chosen category is the catch-all "Other", the item-name field is the first thing to fill and the typed name replaces "Other" in every flow string; keep that rule in src/lib/item-naming.ts so all flows (classic and venue demos) behave the same.
-- Scope the brand-first homepage to `.brand-home` and keep its contact destination in `src/lib/site.ts`; shared controls and festival/showcase themes remain independent so homepage refreshes do not alter demo journeys.
+- Keep the archived brand-first page scoped to `.brand-home`; the public homepage uses the showcase so product presentation changes do not alter festival journeys.
 - Use the uploaded Lostly lockups through a shared component for homepage and festival co-branding, and derive the favicon from the supplied app icon so every surface uses the final brand artwork.
-- Keep /showcase as a separate read-only case study with one 1920×1080 scaler and URL-driven sections; use captured application screens and label proposed operations separately so the demo remains unchanged.
+- Serve the read-only showcase at / and redirect /showcase there with its query and hash preserved; keep one 1920×1080 scaler and URL-driven sections so old shared links and exports remain valid without a competing presentation.
 - Prebuild showcase PNGs and their ZIP from the slide-only render and serve immutable same-origin asset links; regenerate exports when showcase visuals change to avoid browser-dependent export failures.
 - Keep the one-pager/live-demo switch in `src/lib/surfaces.ts` and render it through one shared component on both surfaces, so each surface always offers the way to the other and the active side is derived from the route.
