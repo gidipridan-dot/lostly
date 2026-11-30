@@ -10,3 +10,4 @@
 - Use the uploaded Lostly lockups through a shared component for homepage and festival co-branding, and derive the favicon from the supplied app icon so every surface uses the final brand artwork.
 - Keep /showcase as a separate read-only case study with one 1920×1080 scaler and URL-driven sections; use captured application screens and label proposed operations separately so the demo remains unchanged.
 - Prebuild showcase PNGs and their ZIP from the slide-only render and serve immutable same-origin asset links; regenerate exports when showcase visuals change to avoid browser-dependent export failures.
+- Keep the one-pager/live-demo switch in `src/lib/surfaces.ts` and render it through one shared component on both surfaces, so each surface always offers the way to the other and the active side is derived from the route.

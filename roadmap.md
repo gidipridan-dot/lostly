@@ -64,3 +64,7 @@
 - [x] Replace the temporary homepage artwork with the uploaded Lostly lockup and app icon.
 - [x] Carry the uploaded logo into the festival entrance without changing the journey.
 - [x] Verify homepage, festival entrance, and browser icon on phone and desktop.
+
+# Surface switch
+- [x] Put one clear switch between the one-pager and the live demo on both surfaces.
+- [x] Check the switch on phone and desktop, including deep festival routes.
