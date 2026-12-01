@@ -77,3 +77,6 @@
 # Fully separate public surfaces
 - [x] Remove the remaining demo links from the product showcase.
 - [x] Verify all nine showcase sections and four festival routes on desktop and phone, with no toggle or cross-links.
+
+# Publish the minimal one-pager
+- [x] Serve the new minimal one-pager at the public root URL and confirm it in a browser.
