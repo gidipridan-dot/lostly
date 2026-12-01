@@ -6,8 +6,8 @@
 - Share the festival quest trail across reporting and reunion, and opt into festival quiz presentation with a prop so classic verification stays unchanged.
 - Show festival progression through the shared light-path visual driven by the reunion stage index, replacing duplicate progress displays so the light grows consistently from report to reunion.
 - When the chosen category is the catch-all "Other", the item-name field is the first thing to fill and the typed name replaces "Other" in every flow string; keep that rule in src/lib/item-naming.ts so all flows (classic and venue demos) behave the same.
-- Keep the archived brand-first page scoped to `.brand-home`; the public homepage uses the showcase so product presentation changes do not alter festival journeys.
+- Keep the archived brand-first page scoped to `.brand-home`; the public homepage is that minimal page so product presentation changes do not alter festival journeys.
 - Use the uploaded Lostly lockups through a shared component for homepage and festival co-branding, and derive the favicon from the supplied app icon so every surface uses the final brand artwork.
-- Serve the read-only showcase at / and redirect /showcase there with its query and hash preserved; keep one 1920×1080 scaler and URL-driven sections so old shared links and exports remain valid without a competing presentation.
+- Serve the minimal brand one-pager (no mockups) at /, and keep the read-only showcase unlinked at /showcase; keep one 1920×1080 scaler and URL-driven sections so old shared links and exports remain valid without a competing presentation.
 - Prebuild showcase PNGs and their ZIP from the slide-only render and serve immutable same-origin asset links; regenerate exports when showcase visuals change to avoid browser-dependent export failures.
 - Keep the one-pager (/) and the festival demo (/festival) as separate links with no switch or cross-links between them; they serve different audiences and are shared independently.

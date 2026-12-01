@@ -74,7 +74,7 @@ export default function Showcase() {
         <Button variant="ghost" size="icon" title="Section overview" aria-label="Section overview" aria-pressed={overview} onClick={() => setOverview(!overview)}><Grid2X2 /></Button>
         <Button variant="ghost" size="icon" title="Copy section link" aria-label="Copy section link" onClick={copyLink}><Copy /></Button>
         {showcaseZip && <Button asChild variant="outline" size="sm" title="Download all nine 1920×1080 visuals as a ZIP"><a href={showcaseZip.url} download={showcaseZip.original_filename}><Download /><span>Download All</span></a></Button>}
-        <Button variant="ghost" size="icon" title="Export PDF — choose Save as PDF in the print dialog" aria-label="Export PDF" onClick={() => window.open('/?print', '_blank', 'noopener,noreferrer')}><Printer /></Button>
+        <Button variant="ghost" size="icon" title="Export PDF — choose Save as PDF in the print dialog" aria-label="Export PDF" onClick={() => window.open('/showcase?print', '_blank', 'noopener,noreferrer')}><Printer /></Button>
         <Button variant="outline" onClick={present}><Maximize /> <span className="hidden sm:inline">Present</span></Button>
       </div>
     </header>

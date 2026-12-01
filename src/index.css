@@ -609,3 +609,18 @@ All colors MUST be HSL.
   .journey-glow { opacity: .8; }
   .journey-flash { transition-duration: .6s; }
 }
+
+/* Minimal one-pager additions */
+.brand-eyebrow { font-size: 12px; color: hsl(var(--muted-foreground)); margin-bottom: 28px; }
+.brand-home .brand-label { font-size: 12px; line-height: 1.6; color: hsl(var(--muted-foreground)); }
+.brand-hints { display: grid; gap: 40px; }
+.brand-hints li { display: grid; grid-template-columns: 40px 1fr; column-gap: 20px; }
+.brand-hints li > span { font-size: 12px; color: hsl(var(--muted-foreground)); padding-top: 10px; }
+.brand-hints h3 { font-size: 32px; line-height: 1.2; }
+.brand-hints p { grid-column: 2; margin-top: 6px; font-size: 16px; line-height: 1.6; color: hsl(var(--muted-foreground)); max-width: 440px; }
+.brand-prose { font-size: 22px; line-height: 1.55; max-width: 560px; }
+.brand-vision { font-size: 44px; line-height: 1.15; }
+@media (max-width: 767px) { .brand-prose { font-size: 18px; } .brand-vision { font-size: 32px; } .brand-hints h3 { font-size: 26px; } }
+.brand-statement > p.brand-prose, .brand-statement > p.brand-vision { justify-self: start; max-width: 600px; padding-top: 0; color: hsl(var(--foreground)); }
+.brand-statement > p.brand-vision { font-size: 48px; line-height: 1.12; }
+@media (max-width: 767px) { .brand-statement > p.brand-prose { font-size: 18px; } .brand-statement > p.brand-vision { font-size: 34px; } }
