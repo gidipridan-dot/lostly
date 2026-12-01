@@ -20,7 +20,7 @@ const Index = () => (
     </header>
     <main id="main" tabIndex={-1}>
       <section className="brand-hero brand-container" aria-labelledby="brand-headline">
-        <p className="festival-meta brand-eyebrow brand-arrive">Lost &amp; found, reimagined for venues</p>
+        <p className="festival-meta brand-eyebrow brand-arrive">Built to bring things home.</p>
         <h1 id="brand-headline" className="festival-heading brand-headline brand-arrive">
           <span>Less lost.</span><span>More found.</span>
         </h1>
@@ -47,7 +47,7 @@ const Index = () => (
       </section>
     </main>
     <footer className="brand-footer brand-container">
-      <div><p className="brand-footer-wordmark"><LostlyLockup className="brand-footer-lockup" /></p><p className="brand-tagline">Made for a world in motion.</p></div>
+      <div><p className="brand-footer-wordmark"><LostlyLockup className="brand-footer-lockup" /></p></div>
       <div className="brand-footer-meta">
         <p>© {new Date().getFullYear()} Lostly.</p>
         <Button asChild variant="link" className="brand-contact"><a href={contactDestination}>Contact <ArrowUpRight aria-hidden="true" /></a></Button>
