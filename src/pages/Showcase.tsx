@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, Copy, Download, ExternalLink, Grid2X2, Maximize, Minimize, Printer, X } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Copy, Download, Grid2X2, Maximize, Minimize, Printer, X } from 'lucide-react';
 import { toast } from 'sonner';
 import { Button } from '@/components/ui/button';
 import { ScaledShowcase, ShowcaseSlide } from '@/components/showcase-slide';
@@ -94,7 +94,7 @@ export default function Showcase() {
     <footer className="showcase-controls">
       <div className="flex items-center gap-2"><Button variant="ghost" size="icon" disabled={index === 0} aria-label="Previous section" title="Previous section" onClick={() => go(index - 1)}><ArrowLeft /></Button><span className="font-mono text-xs">{index + 1} / {showcaseSections.length}</span><Button variant="ghost" size="icon" disabled={index === showcaseSections.length - 1} aria-label="Next section" title="Next section" onClick={() => go(index + 1)}><ArrowRight /></Button></div>
       <span className="showcase-current-label">{section.label}</span>
-      <div className="flex items-center gap-2">{png && <Button asChild variant="outline" size="sm" title="Download this section as a 1920×1080 PNG"><a href={png.url} download={png.original_filename}><Download />Download PNG</a></Button>}{section.journey && <Button asChild variant="ghost" size="icon" title="Open demo"><Link to={section.journey} target="_blank" rel="noopener noreferrer" aria-label="Open demo"><ExternalLink /></Link></Button>}</div>
+      <div className="flex items-center gap-2">{png && <Button asChild variant="outline" size="sm" title="Download this section as a 1920×1080 PNG"><a href={png.url} download={png.original_filename}><Download />Download PNG</a></Button>}</div>
     </footer>
     {presenting && <div className="showcase-present-controls"><Button variant="secondary" size="icon" aria-label="Previous section" disabled={index === 0} onClick={() => go(index - 1)}><ArrowLeft /></Button><span>{index + 1} / {showcaseSections.length}</span><Button variant="secondary" size="icon" aria-label="Next section" disabled={index === showcaseSections.length - 1} onClick={() => go(index + 1)}><ArrowRight /></Button><Button variant="secondary" size="icon" aria-label="Exit presentation" title="Exit presentation" onClick={present}><Minimize /></Button></div>}
     {overview && <Button variant="secondary" size="icon" className="showcase-close-grid" title="Close overview" aria-label="Close overview" onClick={() => setOverview(false)}><X /></Button>}

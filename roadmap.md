@@ -73,3 +73,7 @@
 - [x] Make the product showcase the homepage and keep the festival demo separate.
 - [x] Preserve old showcase section links and update the shared switch.
 - [x] Verify homepage, legacy links and round-trip navigation on desktop and phone.
+
+# Fully separate public surfaces
+- [x] Remove the remaining demo links from the product showcase.
+- [x] Verify all nine showcase sections and four festival routes on desktop and phone, with no toggle or cross-links.

@@ -14,4 +14,7 @@ describe('showcase data integrity', () => {
     assert.equal(showcaseIndex('verification'), 5);
     assert.equal(showcaseIndex('unknown'), 0);
   });
+  it('keeps the product showcase separate from the interactive festival demo', () => {
+    assert.equal(showcaseSections.some(section => 'journey' in section), false);
+  });
 });
